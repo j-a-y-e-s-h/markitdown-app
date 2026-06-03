@@ -1,0 +1,339 @@
+{
+  "reports": {
+    "boq": [
+      {
+        "file_name": "Government_Tender_BOQ_Stress_Test_60_Pages.pdf",
+        "pages": 62,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "MarkItDown_Hard_Test_BOQ.pdf",
+        "pages": 16,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "MarkItDown_Test_BOQ.pdf",
+        "pages": 2,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "aa vasani challan.pdf",
+        "pages": 17,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Cash_Bank_07_01_2026.pdf",
+        "pages": 3,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      }
+    ],
+    "scanned": [
+      {
+        "file_name": "DocScanner Apr 17, 2026 5-25 PM.pdf",
+        "pages": 2,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 2,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "HD_tax_invoice_clean.pdf",
+        "pages": 1,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 1,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "WhatsApp Image 2026-04-16 at 3.11.06 PM (1).pdf",
+        "pages": 1,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 1,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Aa Vasani (1).pdf",
+        "pages": 7,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 7,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "SiteMap_Muthiya_Lake_2026-05-01 (13).pdf",
+        "pages": 1,
+        "rows_detected": 0,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      }
+    ],
+    "hindi": [
+      {
+        "file_name": "Jay Khodiyar Enterprise - \u0938\u093e\u0907\u091f \u0938\u0941\u0930\u0915\u094d\u0937\u093e \u092a\u094b\u0938\u094d\u091f\u0930.pdf",
+        "pages": 5,
+        "rows_detected": 3,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "JKE_Site_Safety_Posters.pdf",
+        "pages": 5,
+        "rows_detected": 10,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Jay Khodiyar Enterprise - \u0938\u093e\u0907\u091f \u0938\u0941\u0930\u0915\u094d\u0937\u093e \u092a\u094b\u0938\u094d\u091f\u0930.pdf",
+        "pages": 5,
+        "rows_detected": 3,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "JKE_Site_Safety_Posters.pdf",
+        "pages": 5,
+        "rows_detected": 10,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "JKE_Site_Safety_Posters.html.pdf",
+        "pages": 6,
+        "rows_detected": 21,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      }
+    ],
+    "gujarati": [
+      {
+        "file_name": "Agreement - MC_2026_0002 (1).pdf",
+        "pages": 2,
+        "rows_detected": 2,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 11,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Agreement - MC_2026_0004.pdf",
+        "pages": 2,
+        "rows_detected": 3,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 11,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Agreement - MC_2026_0005.pdf",
+        "pages": 2,
+        "rows_detected": 3,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 11,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Agreement - MC_2026_0010.pdf",
+        "pages": 2,
+        "rows_detected": 3,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 11,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "SPORTS_REPORT.pdf",
+        "pages": 2,
+        "rows_detected": 2,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 2,
+        "accuracy_score": 100
+      }
+    ],
+    "mixed": [
+      {
+        "file_name": "Jay Khodiyar Enterprise - \u0938\u093e\u0907\u091f \u0938\u0941\u0930\u0915\u094d\u0937\u093e \u092a\u094b\u0938\u094d\u091f\u0930.pdf",
+        "pages": 5,
+        "rows_detected": 3,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "JKE_Site_Safety_Posters.pdf",
+        "pages": 5,
+        "rows_detected": 10,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 0,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Agreement - MC_2026_0002 (2).pdf",
+        "pages": 2,
+        "rows_detected": 2,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 11,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Agreement - MC_2026_0004 (1).pdf",
+        "pages": 2,
+        "rows_detected": 5,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 11,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      },
+      {
+        "file_name": "Agreement - MC_2026_0010 (1).pdf",
+        "pages": 2,
+        "rows_detected": 3,
+        "missing_rows": [],
+        "duplicate_rows": [],
+        "unicode_errors_before": 11,
+        "unicode_errors_after": 0,
+        "ocr_pages_triggered": 0,
+        "accuracy_score": 100
+      }
+    ]
+  },
+  "snippets": [
+    {
+      "file_name": "Agreement - MC_2026_0002 (1).pdf",
+      "page": 1,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8\u0aa8\u0ac0",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8\u0aa8\u0ac0"
+    },
+    {
+      "file_name": "Agreement - MC_2026_0004.pdf",
+      "page": 1,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8\u0aa8\u0ac0",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8\u0aa8\u0ac0"
+    },
+    {
+      "file_name": "Agreement - MC_2026_0005.pdf",
+      "page": 1,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8\u0aa8\u0ac0",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8\u0aa8\u0ac0"
+    },
+    {
+      "file_name": "Agreement - MC_2026_0010.pdf",
+      "page": 1,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8\u0aa8\u0ac0",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8\u0aa8\u0ac0"
+    },
+    {
+      "file_name": "Agreement - MC_2026_0002 (2).pdf",
+      "page": 1,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8\u0aa8\u0ac0",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8\u0aa8\u0ac0"
+    },
+    {
+      "file_name": "Agreement - MC_2026_0004 (1).pdf",
+      "page": 1,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8\u0aa8\u0ac0",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8\u0aa8\u0ac0"
+    },
+    {
+      "file_name": "Agreement - MC_2026_0004 (1).pdf",
+      "page": 2,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8"
+    },
+    {
+      "file_name": "Agreement - MC_2026_0010 (1).pdf",
+      "page": 1,
+      "before": "\u0abf\u0aa6\u0ab5\u0ab8\u0aa8\u0ac0",
+      "after": "\u0aa6\u0abf\u0ab5\u0ab8\u0aa8\u0ac0"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "large_boq": {
+    "rows_extracted": 10,
+    "missing_rows": 1,
+    "duplicate_rows": 1,
+    "column_shift_errors": 1,
+    "unicode_errors": 0,
+    "ocr_pages": 0,
+    "processing_time": 0.3808,
+    "memory_usage": 3.06
+  },
+  "scanned": {
+    "rows_extracted": 0,
+    "missing_rows": 0,
+    "duplicate_rows": 0,
+    "column_shift_errors": 0,
+    "unicode_errors": 0,
+    "ocr_pages": 0,
+    "processing_time": 0.0086,
+    "memory_usage": 0.01
+  },
+  "corrupted_font": {
+    "rows_extracted": 0,
+    "missing_rows": 0,
+    "duplicate_rows": 0,
+    "column_shift_errors": 0,
+    "unicode_errors": 0,
+    "ocr_pages": 0,
+    "processing_time": 0.0134,
+    "memory_usage": 0.25
+  },
+  "hindi": {
+    "rows_extracted": 0,
+    "missing_rows": 0,
+    "duplicate_rows": 0,
+    "column_shift_errors": 0,
+    "unicode_errors": 0,
+    "ocr_pages": 0,
+    "processing_time": 0.0327,
+    "memory_usage": 0.63
+  },
+  "gujarati": {
+    "rows_extracted": 0,
+    "missing_rows": 0,
+    "duplicate_rows": 0,
+    "column_shift_errors": 0,
+    "unicode_errors": 0,
+    "ocr_pages": 0,
+    "processing_time": 0.0213,
+    "memory_usage": 0.41
+  }
+}

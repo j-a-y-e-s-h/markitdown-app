@@ -1,0 +1,10 @@
+{
+  "rows_extracted": 1199,
+  "missing_rows": 2,
+  "duplicate_rows": 1,
+  "column_shift_errors": 0,
+  "unicode_errors": 0,
+  "ocr_pages": 2,
+  "processing_time": 0.0309,
+  "memory_usage": 0.66
+}

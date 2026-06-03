@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+markitdown[all]
+openai
+pymupdf
+pdfplumber
+pandas

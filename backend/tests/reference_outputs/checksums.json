@@ -1,0 +1,17 @@
+{
+  "boq_test": {
+    "rows": 0,
+    "score": 100,
+    "md5": "3c8a236ffa0f4c90660801d0002392a5"
+  },
+  "gov_stress": {
+    "rows": 0,
+    "score": 100,
+    "md5": "22f16741760dd2294ab1d160b13b2395"
+  },
+  "gujarati": {
+    "rows": 4,
+    "score": 100,
+    "md5": "372ceff41bb7875263d3047f0457c4c9"
+  }
+}
